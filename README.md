@@ -151,6 +151,7 @@ A lot of work is happening in academia and industry on tools to perform dynamic 
 
 1. [Vulnerability Google Doc](https://docs.google.com/spreadsheet/pub?key=0Am5hHW4ATym7dGhFU1A4X2lqbUJtRm1QSWNRc3E0UlE&single=true&gid=0&output=html)
 * [Root Exploits (from Drozer issue #56)](https://github.com/mwrlabs/drozer/issues/56)
+* [8kSec Battlegrounds](https://8ksec.io/battle/)
 
 ## SAMPLE SOURCES
 
