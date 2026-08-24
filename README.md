@@ -189,6 +189,7 @@ A lot of work is happening in academia and industry on tools to perform dynamic 
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy)
 * [dockerfile/androguard](https://github.com/dweinstein/dockerfile-androguard)
 * [Android Vulnerability Test Suite](https://github.com/AndroidVTS/android-vts) - android-vts scans a device for set of vulnerabilities
+* [Airgate](https://github.com/heyaibi/airgate) - Offline Device-Owner watchdog for hardening dedicated Android devices — 14 wireless/USB/system-tamper signals, reactive hardening and auto factory-reset wipe; 100% offline (no INTERNET permission, Dhizuku/DevicePolicyManager), GPL-3.0.
 
 ## TUTORIALS
 1. [Android Reverse Engineering 101 by Daniele Altomare](http://www.fasteque.com/android-reverse-engineering-101-part-1/)
