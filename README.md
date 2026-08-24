@@ -189,6 +189,7 @@ A lot of work is happening in academia and industry on tools to perform dynamic 
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy)
 * [dockerfile/androguard](https://github.com/dweinstein/dockerfile-androguard)
 * [Android Vulnerability Test Suite](https://github.com/AndroidVTS/android-vts) - android-vts scans a device for set of vulnerabilities
+* [S4](https://github.com/heyaibi/s4) - Offline Android app for BIP-39 → SLIP-39 paper backup — splits any BIP-39 seed phrase or raw entropy into 2-16 SLIP-39 shares (e.g., 6/any-3, 20-33 words) and restores from any T with fingerprint; includes verbatim Recovery Guide for decades-later restore via any SLIP-39 tool; 100% offline (no INTERNET permission), GPL-3.0.
 
 ## TUTORIALS
 1. [Android Reverse Engineering 101 by Daniele Altomare](http://www.fasteque.com/android-reverse-engineering-101-part-1/)
